@@ -7,3 +7,6 @@
 - 規則:數字須對照 IRS / IRC 原文;未驗證標「待確認」。
 
 不構成投資、法律或稅務建議。
+
+## 客戶試用版
+`trial/` 是客戶試用版(橫幅、獨立 localStorage、noindex、到期閘門),由 `python3 trial/build.py` 從 index.html 產生,網址 /us-tax-planner/trial/。到期日改 `trial/expiry.js`。與台灣退休傳承試算的試用版成對製作、互相連結,到期日一併調整。
